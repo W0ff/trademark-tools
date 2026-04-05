@@ -1,0 +1,10 @@
+{
+  "name": "trademark-tools",
+  "description": "AI-powered trademark monitoring pipeline — generate confusion-risk variants, search the web, score threats, and produce attorney-ready reports.",
+  "version": "1.0.0",
+  "author": {
+    "name": "W0ff"
+  },
+  "homepage": "https://github.com/W0ff/trademark-tools",
+  "license": "MIT"
+}

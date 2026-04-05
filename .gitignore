@@ -1,0 +1,14 @@
+# API key files — never commit
+hound-SERP-*.py
+**/hound-SERP-*.py
+
+# Raw SERP lead dumps (large, regenerated each run)
+hound_leads-*.json
+**/hound_leads-*.json
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
